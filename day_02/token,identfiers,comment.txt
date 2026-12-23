@@ -1,0 +1,356 @@
+Python Full Stack Development – Day 2 Notes
+Day 2 – Python Fundamentals
+Today's Topics:
+1. Python Tokens
+2. Identifiers
+3. Comments in Python
+These notes are structured for learning, revision, and interview preparation.
+1. Python Tokens
+What are tokens in Python?
+Tokens are the smallest individual units of a Python program that have a specific meaning to the Python interpreter.
+
+In simple words, tokens are the building blocks of Python code.
+
+Example:
+a = 10
+print(a)
+
+
+In this program, the tokens are:
+- a – Identifier
+- = – Operator
+- 10 – Literal
+- print – Built-in function name
+- ( and ) – Delimiters
+Types of tokens in Python
+Python tokens are mainly classified into five categories.
+Types of Python Tokens
+Python Tokens
+
+Keywords
+
+if, else, for
+
+
+Identifiers
+
+name, age, total
+
+
+Literals
+
+10, "Hello", True
+
+
+Operators
+
++, -, *, ==
+
+
+Delimiters / Punctuators
+
+( ), [ ], , : , .
+
+
+
+
+1.1 Keywords
+Keywords are reserved words in Python that have predefined meanings. We cannot use them as variable names or identifiers.
+
+Examples:
+if
+else
+elif
+for
+while
+break
+continue
+def
+return
+class
+import
+True
+False
+None
+
+
+Example program:
+age = 20
+
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible")
+
+
+Here, if and else are keywords.
+
+
+1.2 Identifiers
+Identifiers are names used to identify variables, functions, classes, and other objects in Python.
+
+Example:
+name = "Rahul"
+age = 21
+
+
+Here, name and age are identifiers.
+
+We will discuss identifier rules in detail in Section 2.
+1.3 Literals
+Literals are fixed values directly written in a Python program.
+
+Types of literals:
+Type	Example
+Integer	100, 25
+Float	10.5, 3.14
+String	"""Python"""
+Boolean	True, False
+None	None
+Complex	2+3j
+
+Example:
+a = 100
+b = 10.5
+name = "Python"
+is_valid = True
+result = None
+
+
+1.4 Operators
+Operators are special symbols used to perform operations on variables and values.
+
+Types of operators:
+
+Operator type	Operators	Purpose
+Arithmetic	+ - * / % // **	Mathematical operations
+Comparison	== != > < >= <=	Compare values
+Assignment	= += -= *=	Assign values
+Logical	and or not	Logical operations
+Membership	in, not in	Check membership
+Identity	is, is not	Check object identity
+Bitwise	& \| ^ ~ << >>	Bit-level operations
+
+Example:
+a = 10
+b = 5
+
+print(a + b)
+print(a > b)
+print(a == b)
+
+
+Output:
+15
+True
+False
+
+
+1.5 Delimiters
+Delimiters are symbols used to organize and separate elements in Python code.
+
+Examples:
+Delimiter	Usage
+( )	Function calls and grouping
+[ ]	Lists and indexing
+{ }	Dictionaries and sets
+:	Starts an indented block
+,	Separates values
+.	Accesses attributes
+;	Separates simple statements
+Example:
+numbers = [10, 20, 30]
+
+student = {
+    "name": "Rahul",
+    "age": 21
+}
+
+print(student["name"])
+
+
+2. Identifiers in Python
+What are identifiers?
+Identifiers are the names given to variables, functions, classes, and other programming elements to identify them in a Python program.
+
+Example:
+student_name = "Rahul"
+student_age = 21
+
+def display():
+    print(student_name)
+
+
+Here:
+- student_name – Variable identifier.
+- student_age – Variable identifier.
+- display – Function identifier.
+Rules for naming identifiers
+There are some important rules to follow when creating identifiers.
+
+Rule 1: An identifier can contain letters.
+name = "Python"
+
+
+Rule 2: An identifier can contain numbers, but cannot start with a number.
+student1 = "Rahul"  # Valid
+1student = "Rahul"  # Invalid
+
+
+Rule 3: An identifier can contain underscores (_).
+student_name = "Rahul"
+total_marks = 450
+
+
+Rule 4: Spaces are not allowed.
+student_name = "Rahul"  # Valid
+student name = "Rahul"  # Invalid
+
+
+Rule 5: Special characters are not allowed, except underscore.
+student_name = "Rahul"  # Valid
+student@name = "Rahul"  # Invalid
+
+
+Rule 6: Keywords cannot be used as identifiers.
+age = 20       # Valid
+if = 20        # Invalid
+
+
+Rule 7: Python identifiers are case-sensitive.
+name = "Rahul"
+Name = "Kumar"
+NAME = "Python"
+
+print(name)
+print(Name)
+print(NAME)
+
+
+Output:
+Rahul
+Kumar
+Python
+
+
+All three are treated as different identifiers.
+Valid and Invalid identifiers
+Valid identifiers	Invalid identifiers	Reason
+name	1name	Starts with number
+student_name	student name	Contains space
+total_marks	total@marks	Special character
+age1	age-1	Hyphen not allowed
+_value	class	Python keyword
+Student	my.name	Dot not allowed
+Naming conventions
+Naming conventions are recommended practices for writing readable and maintainable Python programs.
+Convention	Example	Used for
+snake_case	student_name	Variables and functions
+PascalCase	StudentDetails	Classes
+UPPER_CASE	MAX_VALUE	Constants
+_single_leading_underscore	_value	Internal-use names
+__double_leading_underscore	__value	Name mangling in classes
+Important: Naming conventions are recommendations, whereas identifier rules are mandatory.
+
+3. Comments in Python
+What are comments?
+Comments are non-executable statements written inside a Python program to explain the code and improve readability.
+
+The Python interpreter ignores comments during normal program execution.
+
+Comments help programmers understand the purpose and functionality of the code.
+Types of comments in Python
+There are mainly two common forms of comments:
+1. Single-line comments
+2. Multi-line comments
+3.1 Single-line comments
+Single-line comments begin with the # symbol.
+
+Example:
+# This is a single-line comment
+
+name = "Rahul"
+age = 21
+
+print(name)
+print(age)
+
+
+Output:
+Rahul
+21
+
+
+The Python interpreter ignores the line beginning with #.
+
+Inline comments:
+
+Comments can also be written beside a statement.
+age = 21  # Student age
+
+
+3.2 Multi-line comments
+Python does not have a separate dedicated multi-line comment syntax.
+
+We can write multiple lines beginning with #.
+
+Example:
+# This program demonstrates
+# the addition of two numbers
+# using Python programming
+
+a = 10
+b = 20
+
+print(a + b)
+
+
+Output:
+30
+
+
+Another commonly used approach is triple-quoted strings (''' ''' or """ """).
+"""
+This program calculates
+the sum of two numbers
+and displays the result.
+"""
+
+a = 10
+b = 20
+
+print(a + b)
+
+
+Important: Triple-quoted text is technically a string literal, not a comment. It may serve as a docstring when placed in the appropriate location, such as at the beginning of a module, class, or function.
+3.3 Docstrings
+Docstrings are used to document modules, classes, and functions.
+
+They are written using triple quotes.
+
+Example:
+def add(a, b):
+    """
+    This function adds
+    two numbers.
+    """
+    return a + b
+
+print(add(10, 20))
+
+
+Output:
+30
+
+
+You can access the documentation using:
+print(add.__doc__)
+
+
+Advantages of comments
+1. Improve code readability.
+2. Explain complex logic.
+3. Help developers understand the program.
+4. Make debugging and maintenance easier.
+5. Help team members collaborate.
+6. Document functions and classes.
